@@ -10,6 +10,9 @@ RUN npm install
 # Copy the rest of the application code
 COPY . .
 
+# Debug: list files to verify context
+RUN ls -laR | head -n 50
+
 # Build the application
 RUN npm run build
 
